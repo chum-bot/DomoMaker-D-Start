@@ -5,10 +5,6 @@ function loginPage(req, res) {
     return res.render('login');
 }
 
-function signupPage(req, res) {
-    return res.render('signup');
-}
-
 function logout(req, res) {
     req.session.destroy();
     return res.redirect('/');
@@ -65,7 +61,6 @@ async function signup(req, res) {
 
 module.exports = {
     loginPage, 
-    signupPage, 
     login, 
     logout, 
     signup
